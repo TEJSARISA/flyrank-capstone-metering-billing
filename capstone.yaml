@@ -1,0 +1,5 @@
+run: "uvicorn app.main:app --host 0.0.0.0 --port 8002"
+seed: "python -m app.seed"
+test: "python -m pytest -q"
+base_url: "http://localhost:8002"
+endpoints: {generate: "/generate", usage: "/usage/tenant-a", webhook: "/webhooks/stripe"}
